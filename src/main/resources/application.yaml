@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: winich-careers-api
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: PostgreSQL
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  mvc:
+    # Redirects the root URL to Swagger UI
+    view:
+      prefix: /
+      suffix: .html
+
+server:
+  port: 8080
+  # Increases Tomcat's max header size to prevent "Request header is too large" errors
+  tomcat:
+    max-http-header-size: 65536
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    disable-swagger-default-url: true
+    tags-sorter: alpha
+    custom-css: ".swagger-ui .topbar { display: none !important; } .swagger-ui .information-container .info .description { display: none !important; }"
+
+resend:
+  api-key: ${RESEND_API_KEY}
+  careers-email: ${CAREERS_EMAIL}

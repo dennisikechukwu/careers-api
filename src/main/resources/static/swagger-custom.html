@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winich Farms Careers API</title>
+    <link rel="stylesheet" type="text/css" href="/swagger-ui/swagger-ui.css">
+    <style>
+        body { margin: 0; padding: 0; background: #fafafa; }
+    </style>
+</head>
+<body>
+    <div id="swagger-ui"></div>
+
+    <script src="/swagger-ui/swagger-ui-bundle.js"></script>
+    <script src="/swagger-ui/swagger-ui-standalone-preset.js"></script>
+    <script>
+        window.onload = function () {
+
+            // Plugin that replaces the Topbar component with nothing
+            const HideTopbarPlugin = () => ({
+                components: {
+                    Topbar: () => null
+                }
+            });
+
+            SwaggerUIBundle({
+                url: "/v3/api-docs",
+                dom_id: '#swagger-ui',
+                deepLinking: true,
+                presets: [
+                    SwaggerUIBundle.presets.apis,
+                    SwaggerUIStandalonePreset
+                ],
+                plugins: [
+                    SwaggerUIBundle.plugins.DownloadUrl,
+                    HideTopbarPlugin
+                ],
+                layout: "StandaloneLayout"
+            });
+        };
+    </script>
+</body>
+</html>

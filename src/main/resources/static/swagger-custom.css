@@ -1,0 +1,4 @@
+/* Hides the default Swagger UI top navigation bar */
+.swagger-ui .topbar {
+    display: none !important;
+}
