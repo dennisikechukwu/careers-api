@@ -43,8 +43,9 @@ Create a `.env` file in the project root:
 
 ```env
 DB_URL=jdbc:postgresql://localhost:5433/careers
-DB_USERNAME=postgres
-DB_PASSWORD=postgres
+DB_NAME=careers
+DB_USERNAME=your_db_username
+DB_PASSWORD=your_db_password
 RESEND_API_KEY=your_resend_api_key
 CAREERS_EMAIL=your_recruiting_inbox@example.com
 ```
