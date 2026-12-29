@@ -131,3 +131,7 @@ Applications are not stored in the database. When a candidate submits:
 1. The API validates the job ID exists and files are within the 1MB limit
 2. A confirmation email is sent to the candidate
 3. A notification email with the CV and cover letter attached is sent to the recruiting team inbox (`CAREERS_EMAIL`)
+
+## Author
+
+Built by [Dennis Ikechukwu](https://github.com/dennisikechukwu) · [dennislab.me](https://www.dennislab.me)
